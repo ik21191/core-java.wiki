@@ -1,1 +1,2 @@
-Welcome to the maven-core-test1 wiki!
+Serialization: <br/>
+https://howtodoinjava.com/core-java/serialization/serialversionuid-in-java-and-related-fast-facts/<br/>
