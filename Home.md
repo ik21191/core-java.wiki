@@ -4,6 +4,11 @@ _**Enum**_ : A Java Enum is a special Java type used to define collections of co
 <br/>Sample code
 <br/>https://github.com/ik21191/core-java/tree/master/src/main/java/com/mypack/enums
 
+_**Generics**_ : Generics was first introduced in Java5. Generic programming enables the programmer to create classes, interfaces and methods in which type of data is specified as a parameter. It provides a facility to write an algorithm independent of any specific type of data. Generics also provide type safety. Type safety means ensuring that an operation is being performed on the right type of data before executing that operation.
+
+**Reference**
+<br/>https://www.studytonight.com/java/generic-in-java.php
+
 _**Serialization**_: <br/>
 https://howtodoinjava.com/core-java/serialization/serialversionuid-in-java-and-related-fast-facts/<br/>
 
