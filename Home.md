@@ -1,5 +1,6 @@
 _**Enum**_ : A Java Enum is a special Java type used to define collections of constants. More precisely, a Java enum type is a special kind of Java class. An enum can contain constants, methods etc. Java enums were added in Java 5.
 <br/>Reference : http://tutorials.jenkov.com/java/enums.html
+<br/>https://www.geeksforgeeks.org/enum-in-java/
 <br/>Sample code
 <br/>https://github.com/ik21191/core-java/tree/master/src/main/java/com/mypack/enums
 
