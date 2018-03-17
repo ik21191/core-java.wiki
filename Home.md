@@ -21,6 +21,8 @@ How many objects are created during inheritance: https://www.geeksforgeeks.org/g
 
 _**Thread **_: 
 
+![thread-call-stack](https://github.com/ik21191/core-java/blob/master/staticFiles/thread-call-stack.jpg)
+
 _**Thread Communication**_
 <br/>Reference : https://www.studytonight.com/java/interthread-communication
 
