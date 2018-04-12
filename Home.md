@@ -13,6 +13,8 @@ _**Generics**_ : Generics was first introduced in Java5. Generic programming ena
 **Reference**
 <br/>https://www.studytonight.com/java/generic-in-java.php
 
+_**Annotation**_ : https://beginnersbook.com/2014/09/java-annotations/
+
 _**Anonymous Inner Class**_
 
 _**Serialization**_: <br/>
