@@ -22,6 +22,8 @@ https://howtodoinjava.com/core-java/serialization/serialversionuid-in-java-and-r
 
 http://java-questions.com/Serialization-interview-questions.html
 
+https://javapapers.com/core-java/customize-default-serialization-protocol/
+
 Association explanation:
 https://www.thoughtco.com/association-2034002
 
