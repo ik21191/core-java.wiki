@@ -15,3 +15,5 @@ _**Thread Communication**_
 https://www.programcreek.com/2011/12/monitors-java-synchronization-mechanism/
 
 http://www.javacreed.com/understanding-threads-monitors-and-locks/
+
+_**java.util.concurrent.lock**_ : https://www.journaldev.com/2377/java-lock-example-reentrantlock
