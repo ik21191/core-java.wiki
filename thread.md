@@ -18,4 +18,6 @@ http://www.javacreed.com/understanding-threads-monitors-and-locks/
 
 _**java.util.concurrent.lock**_ : https://www.journaldev.com/2377/java-lock-example-reentrantlock
 
-https://examples.javacodegeeks.com/core-java/util/concurrent/locks-concurrent/readwritelock/java-readwritelock-example/
+http://www.codejava.net/java-core/concurrency/java-readwritelock-and-reentrantreadwritelock-example
+
+https://www.concretepage.com/java/example_readwriteLock_java
