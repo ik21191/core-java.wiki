@@ -21,3 +21,5 @@ _**java.util.concurrent.lock**_ : https://www.journaldev.com/2377/java-lock-exam
 http://www.codejava.net/java-core/concurrency/java-readwritelock-and-reentrantreadwritelock-example
 
 https://www.concretepage.com/java/example_readwriteLock_java
+
+https://www.concretepage.com/java/reentrantlock-java-example-with-lock-unlock-trylock-lockinterruptibly-isheldbycurrentthread-and-getholdcount
