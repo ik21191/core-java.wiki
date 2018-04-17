@@ -30,6 +30,8 @@ Instead of starting a new thread for every task to execute concurrently, the tas
 
 Java 5 comes with built in thread pools in the _**java.util.concurrent**_ package, so you don't have to implement your own thread pool.
 
+http://www.baeldung.com/thread-pool-java-and-guava
+
 http://tutorials.jenkov.com/java-util-concurrent/executorservice.html
 
 https://www.geeksforgeeks.org/thread-pools-java/
