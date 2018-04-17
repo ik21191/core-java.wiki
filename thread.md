@@ -23,3 +23,5 @@ http://www.codejava.net/java-core/concurrency/java-readwritelock-and-reentrantre
 https://www.concretepage.com/java/example_readwriteLock_java
 
 https://www.concretepage.com/java/reentrantlock-java-example-with-lock-unlock-trylock-lockinterruptibly-isheldbycurrentthread-and-getholdcount
+
+_**Thread Pool**_: https://www.geeksforgeeks.org/thread-pools-java/
