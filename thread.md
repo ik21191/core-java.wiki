@@ -28,4 +28,6 @@ _**Thread Pool**_: Thread Pools are useful when you need to limit the number of 
 
 Instead of starting a new thread for every task to execute concurrently, the task can be passed to a thread pool. As soon as the pool has any idle threads the task is assigned to one of them and executed. Internally the tasks are inserted into a _**Blocking Queue**_ which the threads in the pool are dequeuing from. When a new task is inserted into the queue one of the idle threads will dequeue it successfully and execute it. The rest of the idle threads in the pool will be blocked waiting to dequeue tasks.
 
+Java 5 comes with built in thread pools in the _**java.util.concurrent**_ package, so you don't have to implement your own thread pool.
+
 https://www.geeksforgeeks.org/thread-pools-java/
