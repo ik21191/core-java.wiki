@@ -55,3 +55,7 @@ All the synchronization code is centralized in one location and the users of thi
 _**AtomicInteger**_ : https://examples.javacodegeeks.com/core-java/util/concurrent/atomic/atomicinteger/java-atomicinteger-example/
 
 The AtomicReference class provides an object reference variable which can be read and written atomically. By atomic is meant that multiple threads attempting to change the same AtomicReference (e.g. with a compare-and-swap operation) will not make the AtomicReference end up in an inconsistent state. 
+
+_**How to avoid deadlock:**_ One of the best ways to prevent the potential for deadlock is to avoid acquiring more than one lock at a time, which is often practical. However, if that is not possible, you need a strategy that ensures you acquire multiple locks in a consistent, defined order.
+
+https://howtodoinjava.com/core-java/multi-threading/writing-a-deadlock-and-resolving-in-java/
