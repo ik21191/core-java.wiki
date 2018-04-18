@@ -41,3 +41,13 @@ https://www.geeksforgeeks.org/thread-pools-java/
 _**Use of fairness flag in Reentrant Lock**_: https://mishrabagish.wordpress.com/2012/12/17/explicit-vs-intrinsic-locks-in-java-ensuring-thread-scheduling-fairness/
 
 If a thread is trying to acquire a lock already owned by some other thread then it is guaranteed to fail but if the owning thread is trying to acquire the same lock once again, its internal hold count will be incremented by one.
+
+_**Monitor**_ : A monitor is an instance of a class that can be used safely by several threads. All the methods of a monitor are executed with mutual exclusion. So at most one thread can execute a method of the monitor at the same time.
+
+A monitor is an instance of a class that can be used safely by several threads. All the methods of a monitor are executed with mutual exclusion. So at most one thread can execute a method of the monitor at the same time.
+
+There is several advantages on using monitors instead of a lower-level mechanisms :
+
+All the synchronization code is centralized in one location and the users of this code don’t need to know how it’s implemented.
+* The code doesn't depend on the number of processes, it works for as many processes as you want
+* You don’t need to release something like a mutex, so you cannot forget to do it
