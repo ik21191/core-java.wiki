@@ -51,3 +51,5 @@ There is several advantages on using monitors instead of a lower-level mechanism
 All the synchronization code is centralized in one location and the users of this code don’t need to know how it’s implemented.
 * The code doesn't depend on the number of processes, it works for as many processes as you want
 * You don’t need to release something like a mutex, so you cannot forget to do it
+
+_**AtomicInteger**_ : https://examples.javacodegeeks.com/core-java/util/concurrent/atomic/atomicinteger/java-atomicinteger-example/
