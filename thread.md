@@ -37,3 +37,5 @@ http://tutorials.jenkov.com/java-util-concurrent/executorservice.html
 http://mrbool.com/working-with-java-executor-framework-in-multithreaded-application/27560
 
 https://www.geeksforgeeks.org/thread-pools-java/
+
+_**Use of fairness flag in Reentrant Lock**_: https://mishrabagish.wordpress.com/2012/12/17/explicit-vs-intrinsic-locks-in-java-ensuring-thread-scheduling-fairness/
