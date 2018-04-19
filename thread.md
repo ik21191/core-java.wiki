@@ -34,7 +34,7 @@ http://www.baeldung.com/thread-pool-java-and-guava
 
 http://tutorials.jenkov.com/java-util-concurrent/executorservice.html
 
-http://mrbool.com/working-with-java-executor-framework-in-multithreaded-application/27560
+_**Executor Framework**_ best explained: http://mrbool.com/working-with-java-executor-framework-in-multithreaded-application/27560
 
 https://www.geeksforgeeks.org/thread-pools-java/
 
