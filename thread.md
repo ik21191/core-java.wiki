@@ -61,3 +61,5 @@ _**How to avoid deadlock:**_ One of the best ways to prevent the potential for d
 https://howtodoinjava.com/core-java/multi-threading/writing-a-deadlock-and-resolving-in-java/
 
 _**Thread Interruption**_: An interrupt is an indication to a thread that it should stop what it is doing and do something else. It's up to the programmer to decide exactly how a thread responds to an interrupt, but it is very common for the thread to terminate.
+
+http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html?m=1
