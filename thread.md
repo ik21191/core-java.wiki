@@ -63,3 +63,7 @@ https://howtodoinjava.com/core-java/multi-threading/writing-a-deadlock-and-resol
 _**Thread Interruption**_: An interrupt is an indication to a thread that it should stop what it is doing and do something else. It's up to the programmer to decide exactly how a thread responds to an interrupt, but it is very common for the thread to terminate.
 
 http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html?m=1
+
+Callabke and Future:https://www.geeksforgeeks.org/callable-future-java/
+
+https://www.journaldev.com/1090/java-callable-future-example/amp
