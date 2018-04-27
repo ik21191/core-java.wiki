@@ -64,7 +64,7 @@ _**Thread Interruption**_: If any thread is in sleeping or waiting state then us
 
 _**Reference**_: https://www.geeksforgeeks.org/how-a-thread-can-interrupt-an-another-thread-in-java/
 
-http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html?m=1
+_**CountDawnLatch and Cyclic barrier**_ : http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html?m=1
 
 Callabke and Future:https://www.geeksforgeeks.org/callable-future-java/
 
