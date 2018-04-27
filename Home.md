@@ -20,6 +20,8 @@ _**Anonymous Inner Class**_
 _**Serialization**_: <br/>
 https://howtodoinjava.com/core-java/serialization/serialversionuid-in-java-and-related-fast-facts/<br/>
 
+_**Externalisation**_: http://www.jusfortechies.com/java/core-java/externalization.php
+
 http://java-questions.com/Serialization-interview-questions.html
 
 https://javapapers.com/core-java/customize-default-serialization-protocol/
