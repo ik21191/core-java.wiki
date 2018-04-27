@@ -66,6 +66,8 @@ _**Reference**_: https://www.geeksforgeeks.org/how-a-thread-can-interrupt-an-ano
 
 _**CountDawnLatch and Cyclic barrier**_ : http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html?m=1
 
+http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html
+
 _**Callable and Future**_: https://www.geeksforgeeks.org/callable-future-java/
 
 https://www.journaldev.com/1090/java-callable-future-example/amp
