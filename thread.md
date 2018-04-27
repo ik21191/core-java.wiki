@@ -73,3 +73,5 @@ http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html
 _**Callable and Future**_: https://www.geeksforgeeks.org/callable-future-java/
 
 https://www.journaldev.com/1090/java-callable-future-example/amp
+
+_**ThreadLocal**_: http://tutorials.jenkov.com/java-concurrency/threadlocal.html
