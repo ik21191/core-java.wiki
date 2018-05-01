@@ -44,8 +44,6 @@ If a thread is trying to acquire a lock already owned by some other thread then 
 
 _**Monitor**_ : A monitor is an instance of a class that can be used safely by several threads. All the methods of a monitor are executed with mutual exclusion. So at most one thread can execute a method of the monitor at the same time.
 
-A monitor is an instance of a class that can be used safely by several threads. All the methods of a monitor are executed with mutual exclusion. So at most one thread can execute a method of the monitor at the same time.
-
 There is several advantages on using monitors instead of a lower-level mechanisms :
 
 All the synchronization code is centralized in one location and the users of this code don’t need to know how it’s implemented.
