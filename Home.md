@@ -4,6 +4,8 @@ _**Enum**_ : A Java Enum is a special Java type used to define collections of co
 <br/>Sample code
 <br/>https://github.com/ik21191/core-java/tree/master/src/main/java/com/mypack/enums
 
+_**Nested classes**_ : http://tutorials.jenkov.com/java/nested-classes.html
+
 _**Immutable Object/Class**_ : An object is immutable if its state cannot change after construction. Immutable objects don’t expose any way for other objects to modify their state; the object’s fields are initialized only once inside the constructor and never change again.
 
 _**Reference**_ : https://dzone.com/articles/how-to-create-an-immutable-class-in-java
