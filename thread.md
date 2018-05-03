@@ -11,6 +11,8 @@ An instance of **Thread** class is just an object, like any other object in java
 _**Thread Communication**_
 <br/>Reference : https://www.studytonight.com/java/interthread-communication
 
+_**Wait and Sleep**_ : http://javaconceptoftheday.com/difference-between-wait-and-sleep-methods-in-java/
+
 **Thread: Monitor and Lock real example<br/>**
 https://www.programcreek.com/2011/12/monitors-java-synchronization-mechanism/
 
