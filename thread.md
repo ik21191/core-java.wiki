@@ -40,6 +40,8 @@ _**Executor Framework**_ best explained: http://mrbool.com/working-with-java-exe
 
 https://www.geeksforgeeks.org/thread-pools-java/
 
+http://www.codejava.net/java-core/concurrency/java-concurrency-understanding-thread-pool-and-executors
+
 _**Use of fairness flag in Reentrant Lock**_: https://mishrabagish.wordpress.com/2012/12/17/explicit-vs-intrinsic-locks-in-java-ensuring-thread-scheduling-fairness/
 
 If a thread is trying to acquire a lock already owned by some other thread then it is guaranteed to fail but if the owning thread is trying to acquire the same lock once again, its internal hold count will be incremented by one.
