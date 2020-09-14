@@ -3,7 +3,6 @@ _**Enum**_ : A Java Enum is a special Java type used to define collections of co
 <br/>https://www.geeksforgeeks.org/enum-in-java/
 
 https://gorbeia.wordpress.com/2015/03/11/java-enums-vs-constants/
-
 <br/>Sample code
 <br/>https://github.com/ik21191/core-java/tree/master/src/main/java/com/mypack/enums
 
