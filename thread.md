@@ -13,7 +13,7 @@ An instance of **Thread** class is just an object, like any other object in java
 _**Thread Communication**_
 <br/>Reference : https://www.studytonight.com/java/interthread-communication
 
-**Wait and Notify **  https://www.baeldung.com/java-wait-notify
+_**Wait and Notify **_  https://www.baeldung.com/java-wait-notify
 
 _**Wait and Sleep**_ : http://javaconceptoftheday.com/difference-between-wait-and-sleep-methods-in-java/
 
