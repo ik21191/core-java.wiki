@@ -15,6 +15,8 @@ _**Thread Communication**_
 
 **Wait and Notify** : https://www.baeldung.com/java-wait-notify
 
+https://www.geeksforgeeks.org/inter-thread-communication-java/
+
 _**Wait and Sleep**_ : http://javaconceptoftheday.com/difference-between-wait-and-sleep-methods-in-java/
 
 **Thread: Monitor and Lock real example<br/>**
