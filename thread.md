@@ -17,6 +17,8 @@ _**Thread Communication**_
 
 https://www.geeksforgeeks.org/inter-thread-communication-java/
 
+**Thread Priority** : https://www.geeksforgeeks.org/java-thread-priority-multithreading/#:~:text=Whenever%20we%20create%20a%20thread,in%20Thread%20class%20for%20priority.
+
 _**Wait and Sleep**_ : http://javaconceptoftheday.com/difference-between-wait-and-sleep-methods-in-java/
 
 **Thread: Monitor and Lock real example<br/>**
