@@ -1,3 +1,5 @@
+<pre><code>Hello Imran Khan</code></pre>
+
 _**Thread**_: A program can be divided into a number of small processes. Each small process can be addressed as a single thread (a lightweight process). You can think of a lightweight process as a virtual CPU that executes code or system calls. You usually do not need to concern yourself with lightweight processes to program with threads. Multithreaded programs contain two or more threads that can run concurrently and each thread defines a separate path of execution. This means that a single program can perform two or more tasks simultaneously. For example, one thread is writing content on a file at the same time another **thread** is performing spelling check.
 
 In Java, the word thread means two different things.
