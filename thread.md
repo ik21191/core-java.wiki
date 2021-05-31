@@ -46,6 +46,8 @@ http://tutorials.jenkov.com/java-util-concurrent/executorservice.html
 
 _**Executor Framework**_ best explained: http://mrbool.com/working-with-java-executor-framework-in-multithreaded-application/27560
 
+https://stackabuse.com/concurrency-in-java-the-executor-framework/
+
 https://www.geeksforgeeks.org/thread-pools-java/
 
 http://www.codejava.net/java-core/concurrency/java-concurrency-understanding-thread-pool-and-executors
@@ -81,6 +83,8 @@ http://www.java67.com/2015/06/how-to-use-cyclicbarrier-in-java.html
 http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html
 
 _**Callable and Future**_: https://www.geeksforgeeks.org/callable-future-java/
+
+https://www.baeldung.com/java-runnable-callable
 
 https://www.journaldev.com/1090/java-callable-future-example/amp
 
