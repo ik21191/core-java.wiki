@@ -24,8 +24,6 @@ _**Wait and Sleep**_ : http://javaconceptoftheday.com/difference-between-wait-an
 **Thread: Monitor and Lock real example<br/>**
 https://www.programcreek.com/2011/12/monitors-java-synchronization-mechanism/
 
-http://www.javacreed.com/understanding-threads-monitors-and-locks/
-
 _**java.util.concurrent.lock**_ : https://www.journaldev.com/2377/java-lock-example-reentrantlock
 
 http://www.codejava.net/java-core/concurrency/java-readwritelock-and-reentrantreadwritelock-example
