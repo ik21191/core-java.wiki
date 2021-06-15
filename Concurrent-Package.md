@@ -45,3 +45,5 @@ public class java.util.concurrent.locks.ReentrantLock implements java.util.concu
 
 </code>
 </pre>
+
+**Semaphore** : https://www.edureka.co/blog/semaphore-in-java/
