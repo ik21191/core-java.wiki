@@ -39,3 +39,5 @@ _**Thread Interruption**_: If any thread is in sleeping or waiting state then us
 
 _**Reference**_: https://www.geeksforgeeks.org/how-a-thread-can-interrupt-an-another-thread-in-java/
 
+_**ThreadLocal**_: http://tutorials.jenkov.com/java-concurrency/threadlocal.html
+
