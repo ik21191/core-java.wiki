@@ -102,6 +102,4 @@ https://www.baeldung.com/java-runnable-callable
 
 https://www.journaldev.com/1090/java-callable-future-example/amp
 
-_**ThreadLocal**_: http://tutorials.jenkov.com/java-concurrency/threadlocal.html
-
 **Semaphore** : https://techvidvan.com/tutorials/semaphore-in-java/
