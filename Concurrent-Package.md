@@ -103,3 +103,5 @@ https://www.baeldung.com/java-runnable-callable
 https://www.journaldev.com/1090/java-callable-future-example/amp
 
 **Semaphore** : https://techvidvan.com/tutorials/semaphore-in-java/
+
+**BlockingQueue** : https://www.baeldung.com/java-blocking-queue
