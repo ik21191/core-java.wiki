@@ -1,4 +1,6 @@
-https://dzone.com/articles/functional-interface-explained-in-detail-introduce 
+https://dzone.com/articles/functional-interface-explained-in-detail-introduce
+
+**Java8 Predefined Functions:** https://medium.com/swlh/understanding-java-8s-consumer-supplier-predicate-and-function-c1889b9423d
 
 New Date and Time API: https://www.journaldev.com/2800/java-8-date-localdate-localdatetime-instant
 
