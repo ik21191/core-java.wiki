@@ -27,5 +27,6 @@ public final class java.util.Optional<T> {
   static {};
 }
 ```
+https://www.interviewbit.com/java-8-interview-questions/
 
 https://beginnersbook.com/2017/10/java-8-optional-class/
