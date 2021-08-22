@@ -15,7 +15,7 @@ A Java Enum is a special Java type used to define collections of constants. More
 <br/>https://www.geeksforgeeks.org/enum-in-java/
 https://gorbeia.wordpress.com/2015/03/11/java-enums-vs-constants/
 <br/>Sample code
-<br/>https://github.com/ik21191/core-java/tree/master/src/main/java/com/mypack/enums
+https://github.com/ik21191/core-java/blob/master/basic/src/main/java/com/mypack/basic/SemesterTest.java
 
 ## Generics: 
 Generics was first introduced in Java5. Generic programming enables the programmer to create classes, interfaces and methods in which type of data is specified as a parameter. It provides a facility to write an algorithm independent of any specific type of data. Generics also provide type safety. Type safety means ensuring that an operation is being performed on the right type of data before executing that operation.
