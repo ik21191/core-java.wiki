@@ -9,6 +9,10 @@ https://github.com/ik21191/core-java/blob/master/basic/src/main/java/com/mypack/
 
 https://dzone.com/articles/how-to-create-an-immutable-class-in-java
 
+
+## Cloning: 
+**Copy constructor** : https://www.baeldung.com/java-copy-constructor#:~:text=A%20copy%20constructor%20in%20a,copy%20of%20an%20existing%20object.
+
 ## Enum:
 A Java Enum is a special Java type used to define collections of constants. More precisely, a Java enum type is a special kind of Java class. An enum can contain constants, methods etc. Java enums were added in Java 5.
 <br/>http://tutorials.jenkov.com/java/enums.html
