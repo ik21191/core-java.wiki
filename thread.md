@@ -8,6 +8,8 @@ An instance of **Thread** class is just an object, like any other object in java
 
 ![thread-call-stack](https://github.com/ik21191/core-java/blob/master/staticFiles/thread-call-stack.jpg)
 
+https://www.wideskills.com/java-tutorial/java-threads-tutorial
+
 **Object and Class level lock**: https://www.tutorialspoint.com/object-level-lock-vs-class-level-lock-in-java
 
 _**Thread Communication**_
