@@ -9,6 +9,8 @@ https://github.com/ik21191/core-java/blob/master/basic/src/main/java/com/mypack/
 
 https://dzone.com/articles/how-to-create-an-immutable-class-in-java
 
+https://www.journaldev.com/129/how-to-create-immutable-class-in-java
+
 
 ## Cloning: 
 **Copy constructor** : https://www.baeldung.com/java-copy-constructor#:~:text=A%20copy%20constructor%20in%20a,copy%20of%20an%20existing%20object.
