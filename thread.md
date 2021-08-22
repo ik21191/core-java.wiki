@@ -10,6 +10,8 @@ An instance of **Thread** class is just an object, like any other object in java
 
 https://www.wideskills.com/java-tutorial/java-threads-tutorial
 
+**Synchronization:** https://www.mygreatlearning.com/blog/synchronization-in-java/#LockConceptinJava
+
 **Object and Class level lock**: https://www.tutorialspoint.com/object-level-lock-vs-class-level-lock-in-java
 
 _**Thread Communication**_
