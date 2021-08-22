@@ -23,3 +23,15 @@ Generics was first introduced in Java5. Generic programming enables the programm
 
 _**Annotation**_ : https://beginnersbook.com/2014/09/java-annotations/
 
+## Memory Leak in Java:
+In Java, when a developer wants to create and use a new object using, e.g. new Integer(5), he doesn't have to allocate memory – this is being taken care of by the Java Virtual Machine (JVM). During the life of the application JVM periodically checks which objects in memory are still being used and which are not. Unused objects can be discarded and memory reclaimed and reused again. This process is called garbage collection and the corresponding piece of JVM is called Garbage Collector, or GC.
+
+_**Memory leak in Java is a situation where some objects are not used by application any more, but GC fails to recognize them as unused.**_
+
+As a result, these objects remain in memory indefinitely reducing the amount of memory available to the application.
+
+_**Reference**_: https://dzone.com/articles/what-memory-leak-java<br/>
+Explain with Diagram and program: https://stackify.com/memory-leaks-java/
+
+_**Garbage Collection Questions**_: http://www.baeldung.com/java-memory-management-interview-questions
+
