@@ -35,3 +35,4 @@ Explain with Diagram and program: https://stackify.com/memory-leaks-java/
 
 _**Garbage Collection Questions**_: http://www.baeldung.com/java-memory-management-interview-questions
 
+Finalize() method: https://www.geeksforgeeks.org/g-fact-24-finalfinally-and-finalize-in-java/
