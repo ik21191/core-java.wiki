@@ -24,6 +24,8 @@ _**Thread Communication**_
 
 https://www.geeksforgeeks.org/inter-thread-communication-java/
 
+Reason of not calling wait/notify in synchronized method: https://stackoverflow.com/questions/25295756/why-to-use-wait-method-on-strings-or-other-objects
+
 **Spurious wakeup** : http://tutorials.jenkov.com/java-concurrency/thread-signaling.html
 
 **Thread Priority** : https://www.geeksforgeeks.org/java-thread-priority-multithreading/#:~:text=Whenever%20we%20create%20a%20thread,in%20Thread%20class%20for%20priority.
