@@ -60,6 +60,34 @@ _**Thread Pool**_: Thread Pools are useful when you need to limit the number of 
 Instead of starting a new thread for every task to execute concurrently, the task can be passed to a thread pool. As soon as the pool has any idle threads the task is assigned to one of them and executed. Internally the tasks are inserted into a _**Blocking Queue**_ which the threads in the pool are dequeuing from. When a new task is inserted into the queue one of the idle threads will dequeue it successfully and execute it. The rest of the idle threads in the pool will be blocked waiting to dequeue tasks.
 
 Java 5 comes with built in thread pools in the _**java.util.concurrent**_ package, so you don't have to implement your own thread pool.
+<pre>
+<code>
+Compiled from "Executor.java"
+public interface java.util.concurrent.Executor {
+  public abstract void execute(java.lang.Runnable);
+}
+</code>
+</pre>
+
+<pre>
+<code>
+Compiled from "ExecutorService.java"
+public interface java.util.concurrent.ExecutorService extends java.util.concurrent.Executor {
+  public abstract void shutdown();
+  public abstract java.util.List<java.lang.Runnable> shutdownNow();
+  public abstract boolean isShutdown();
+  public abstract boolean isTerminated();
+  public abstract boolean awaitTermination(long, java.util.concurrent.TimeUnit) throws java.lang.InterruptedException;
+  public abstract <T> java.util.concurrent.Future<T> submit(java.util.concurrent.Callable<T>);
+  public abstract <T> java.util.concurrent.Future<T> submit(java.lang.Runnable, T);
+  public abstract java.util.concurrent.Future<?> submit(java.lang.Runnable);
+  public abstract <T> java.util.List<java.util.concurrent.Future<T>> invokeAll(java.util.Collection<? extends java.util.concurrent.Callable<T>>) throws java.lang.InterruptedException;
+  public abstract <T> java.util.List<java.util.concurrent.Future<T>> invokeAll(java.util.Collection<? extends java.util.concurrent.Callable<T>>, long, java.util.concurrent.TimeUnit) throws java.lang.InterruptedException;
+  public abstract <T> T invokeAny(java.util.Collection<? extends java.util.concurrent.Callable<T>>) throws java.lang.InterruptedException, java.util.concurrent.ExecutionException;
+  public abstract <T> T invokeAny(java.util.Collection<? extends java.util.concurrent.Callable<T>>, long, java.util.concurrent.TimeUnit) throws java.lang.InterruptedException, java.util.concurrent.ExecutionException, java.util.concurrent.TimeoutException;
+}
+</code>
+</pre>
 
 http://www.baeldung.com/thread-pool-java-and-guava
 
