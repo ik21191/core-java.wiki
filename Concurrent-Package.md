@@ -103,6 +103,13 @@ http://www.codejava.net/java-core/concurrency/java-concurrency-understanding-thr
 
 _**Use of fairness flag in Reentrant Lock**_: https://mishrabagish.wordpress.com/2012/12/17/explicit-vs-intrinsic-locks-in-java-ensuring-thread-scheduling-fairness/
 
+### Callable and Future:
+https://www.geeksforgeeks.org/callable-future-java/
+
+https://www.baeldung.com/java-runnable-callable
+
+https://www.journaldev.com/1090/java-callable-future-example/amp
+
 If a thread is trying to acquire a lock already owned by some other thread then it is guaranteed to fail but if the owning thread is trying to acquire the same lock once again, its internal hold count will be incremented by one.
 
 _**Monitor**_ : A monitor is an instance of a class that can be used safely by several threads. All the methods of a monitor are executed with mutual exclusion. So at most one thread can execute a method of the monitor at the same time.
@@ -124,12 +131,6 @@ http://www.java67.com/2015/06/how-to-use-cyclicbarrier-in-java.html
 http://javarevisited.blogspot.in/2012/07/countdownlatch-example-in-java.html
 
 **Cyclic Barrier** : https://www.netjstech.com/2016/01/cyclicbarrier-in-java-concurrency.html 
-
-_**Callable and Future**_: https://www.geeksforgeeks.org/callable-future-java/
-
-https://www.baeldung.com/java-runnable-callable
-
-https://www.journaldev.com/1090/java-callable-future-example/amp
 
 **Semaphore** : https://techvidvan.com/tutorials/semaphore-in-java/
 
