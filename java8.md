@@ -1,5 +1,8 @@
 https://dzone.com/articles/functional-interface-explained-in-detail-introduce
 
+### BinaryOperator: <br/>
+https://www.logicbig.com/how-to/code-snippets/jcode-java-functional-interfaces-binaryoperator-andthen.html
+
 **Java8 Predefined Functions:** https://medium.com/swlh/understanding-java-8s-consumer-supplier-predicate-and-function-c1889b9423d
 
 New Date and Time API: https://www.journaldev.com/2800/java-8-date-localdate-localdatetime-instant
