@@ -4,6 +4,7 @@ https://dzone.com/articles/functional-interface-explained-in-detail-introduce
 https://www.logicbig.com/how-to/code-snippets/jcode-java-functional-interfaces-binaryoperator-andthen.html <br/>
 **To Sum elements of list:** https://www.baeldung.com/java-stream-sum#:~:text=The%20second%20method%20for%20calculating,stream()%20.
 
+**ditinct() method of stream:** https://howtodoinjava.com/java8/java-stream-distinct-examples/
 
 **Java8 Predefined Functions:** https://medium.com/swlh/understanding-java-8s-consumer-supplier-predicate-and-function-c1889b9423d
 
