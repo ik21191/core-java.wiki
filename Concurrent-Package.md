@@ -101,6 +101,8 @@ https://www.geeksforgeeks.org/thread-pools-java/
 
 http://www.codejava.net/java-core/concurrency/java-concurrency-understanding-thread-pool-and-executors
 
+https://www.baeldung.com/java-executor-service-tutorial
+
 _**Use of fairness flag in Reentrant Lock**_: https://mishrabagish.wordpress.com/2012/12/17/explicit-vs-intrinsic-locks-in-java-ensuring-thread-scheduling-fairness/
 
 ### Callable and Future:
