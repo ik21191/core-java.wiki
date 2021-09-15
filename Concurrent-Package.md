@@ -55,6 +55,7 @@ https://www.concretepage.com/java/example_readwriteLock_java
 https://www.concretepage.com/java/reentrantlock-java-example-with-lock-unlock-trylock-lockinterruptibly-isheldbycurrentthread-and-getholdcount
 
 ## Thread Pool and Executor Framework:
+**Why need thread pool:** https://medium.com/coding-becomes-easy/how-threadpool-works-internally-in-java-904f1e87fea <br/>
 _**Thread Pool**_: Thread Pools are useful when you need to limit the number of threads running in your application at the same time. There is a performance overhead associated with starting a new thread, and each thread is also allocated some memory for its stack etc.
 
 Instead of starting a new thread for every task to execute concurrently, the task can be passed to a thread pool. As soon as the pool has any idle threads the task is assigned to one of them and executed. Internally the tasks are inserted into a _**Blocking Queue**_ which the threads in the pool are dequeuing from. When a new task is inserted into the queue one of the idle threads will dequeue it successfully and execute it. The rest of the idle threads in the pool will be blocked waiting to dequeue tasks.
