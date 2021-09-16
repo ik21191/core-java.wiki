@@ -7,6 +7,7 @@ https://www.logicbig.com/how-to/code-snippets/jcode-java-functional-interfaces-b
 **ditinct() method of stream:** https://howtodoinjava.com/java8/java-stream-distinct-examples/
 
 ## Grouping
+**Collectors.mapping():** https://www.javabrahman.com/java-8/java-8-how-to-use-collectors-mapping-collector-with-examples/ <br/>
 https://www.javabrahman.com/java-8/java-8-grouping-with-collectors-groupingby-method-tutorial-with-examples/
 
 **Java8 Predefined Functions:** https://medium.com/swlh/understanding-java-8s-consumer-supplier-predicate-and-function-c1889b9423d
