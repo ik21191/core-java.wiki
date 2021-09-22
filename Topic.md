@@ -53,3 +53,10 @@ https://www.journaldev.com/2856/java-jvm-memory-model-memory-management-in-java 
 https://dzone.com/articles/understanding-the-java-memory-model-and-the-garbag <br/>
 http://tutorials.jenkov.com/java-concurrency/java-memory-model.html<br/>
 https://www.baeldung.com/java-permgen-metaspace
+
+## Serialization:
+https://howtodoinjava.com/core-java/serialization/serialversionuid-in-java-and-related-fast-facts/<br/>
+http://java-questions.com/Serialization-interview-questions.html<br/>
+https://javapapers.com/core-java/customize-default-serialization-protocol/<br/>
+https://javabeginnerstutorial.com/core-java-tutorial/transient-vs-static-variable-java/<br/>
+_**Externalisation**_: https://www.codejava.net/java-se/file-io/understanding-java-externalization-with-examples
