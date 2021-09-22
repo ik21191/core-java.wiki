@@ -1,8 +1,11 @@
 ## ClassLoader:
 https://www.geeksforgeeks.org/classloader-in-java/
 
-## Immutable Classes:
+## Inner Class:
+https://www.geeksforgeeks.org/inner-class-java/ <br/>
+https://www.geeksforgeeks.org/anonymous-inner-class-java/
 
+## Immutable Classes:
 Immutable objects are those objects whose state can not be changed once created. Class whose objects possess this characteristic can be termed as immutable class.
 For example : String , Integer.
 
@@ -13,7 +16,6 @@ https://github.com/ik21191/core-java/blob/master/basic/src/main/java/com/mypack/
 https://dzone.com/articles/how-to-create-an-immutable-class-in-java
 
 https://www.journaldev.com/129/how-to-create-immutable-class-in-java
-
 
 ## Cloning: 
 **Copy constructor** : https://www.baeldung.com/java-copy-constructor#:~:text=A%20copy%20constructor%20in%20a,copy%20of%20an%20existing%20object.
