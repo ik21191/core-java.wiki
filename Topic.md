@@ -47,3 +47,8 @@ Explain with Diagram and program: https://stackify.com/memory-leaks-java/
 _**Garbage Collection Questions**_: http://www.baeldung.com/java-memory-management-interview-questions
 
 Finalize() method: https://www.geeksforgeeks.org/g-fact-24-finalfinally-and-finalize-in-java/
+
+## Java Memory Model:
+https://www.journaldev.com/2856/java-jvm-memory-model-memory-management-in-java <br/>
+https://dzone.com/articles/understanding-the-java-memory-model-and-the-garbag <br/>
+http://tutorials.jenkov.com/java-concurrency/java-memory-model.html
