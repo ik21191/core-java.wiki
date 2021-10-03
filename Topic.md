@@ -64,7 +64,8 @@ _**Externalisation**_: https://www.codejava.net/java-se/file-io/understanding-ja
 ## Design Pattern:
 https://howtodoinjava.com/gang-of-four-java-design-patterns/
 
-### Creational Design Pattern:
+### 1. Creational Design Pattern:
+https://www.baeldung.com/creational-design-patterns <br/>
 **Factory design pattern :** <br/>
 https://www.journaldev.com/1827/java-design-patterns-example-tutorial<br/>
 https://www.journaldev.com/1392/factory-design-pattern-in-java/amp<br/>
@@ -76,12 +77,9 @@ https://www.geeksforgeeks.org/singleton-design-pattern/
 https://howtodoinjava.com/design-patterns/creational/builder-pattern-in-java/#:~:text=The%20builder%20pattern%20is%20a,object%20it%20is%20to%20create.<br/>
 https://dzone.com/articles/design-patterns-the-builder-pattern<br/>
 
+### 2. Structural Design Patterns:
+**Decorator patter** https://dzone.com/articles/decorator-design-pattern-in-java <br/>
+**Facade Design Pattern**: http://www.thejavageek.com/2016/06/21/facade-design-pattern/
 
-_**Facade Design Pattern**_: http://www.thejavageek.com/2016/06/21/facade-design-pattern/
-http://www.baeldung.com/creational-design-patterns
 
-
-
-**Decorator patter**
-
-https://dzone.com/articles/decorator-design-pattern-in-java
+### 3. Behavioral Design Patterns:
