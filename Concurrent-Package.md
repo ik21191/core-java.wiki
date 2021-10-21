@@ -104,7 +104,8 @@ http://www.codejava.net/java-core/concurrency/java-concurrency-understanding-thr
 
 https://www.baeldung.com/java-executor-service-tutorial
 
-https://winterbe.com/posts/2015/04/07/java8-concurrency-tutorial-thread-executor-examples/
+https://winterbe.com/posts/2015/04/07/java8-concurrency-tutorial-thread-executor-examples/<br/>
+https://stackify.com/java-thread-pools/<br/>
 
 _**Use of fairness flag in Reentrant Lock**_: https://mishrabagish.wordpress.com/2012/12/17/explicit-vs-intrinsic-locks-in-java-ensuring-thread-scheduling-fairness/
 
