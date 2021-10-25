@@ -84,3 +84,5 @@ https://dzone.com/articles/design-patterns-the-builder-pattern<br/>
 
 
 ### 3. Behavioral Design Patterns:
+**Strategy Design Patter**<br/>
+https://howtodoinjava.com/design-patterns/behavioral/strategy-design-pattern/
