@@ -74,6 +74,7 @@ https://www.journaldev.com/1827/java-design-patterns-example-tutorial<br/>
 https://www.journaldev.com/1392/factory-design-pattern-in-java/amp<br/>
 
 **Singleton Design Pattern**<br/>
+https://javatechonline.com/singleton-design-pattern-in-java-with-all-scenarios/<br/>
 https://www.geeksforgeeks.org/singleton-design-pattern/
 
 **Builder Design Patter**<br/>
