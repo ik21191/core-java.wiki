@@ -44,3 +44,5 @@ https://www.interviewbit.com/java-8-interview-questions/
 https://beginnersbook.com/2017/10/java-8-optional-class/
 
 https://beginnersbook.com/2017/10/method-references-in-java-8/
+
+https://www.javabrahman.com/java-8/understanding-java-8-streams-operations-intermediate-and-terminal-operations-tutorial-with-examples/
