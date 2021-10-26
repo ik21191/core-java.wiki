@@ -83,7 +83,7 @@ https://dzone.com/articles/design-patterns-the-builder-pattern<br/>
 
 ### 2. Structural Design Patterns:
 **Decorator patter** https://dzone.com/articles/decorator-design-pattern-in-java <br/>
-**Facade Design Pattern**: http://www.thejavageek.com/2016/06/21/facade-design-pattern/
+**Facade Design Pattern**: https://howtodoinjava.com/design-patterns/structural/facade-design-pattern/
 
 
 ### 3. Behavioral Design Patterns:
