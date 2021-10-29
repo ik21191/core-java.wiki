@@ -47,3 +47,6 @@ _**Reference**_: https://www.geeksforgeeks.org/how-a-thread-can-interrupt-an-ano
 
 _**ThreadLocal**_: http://tutorials.jenkov.com/java-concurrency/threadlocal.html
 
+## Volatile Keyword:
+https://www.scientecheasy.com/2020/08/volatile-keyword-in-java.html/
+
