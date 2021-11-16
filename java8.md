@@ -46,3 +46,6 @@ https://beginnersbook.com/2017/10/java-8-optional-class/
 https://beginnersbook.com/2017/10/method-references-in-java-8/
 
 https://www.javabrahman.com/java-8/understanding-java-8-streams-operations-intermediate-and-terminal-operations-tutorial-with-examples/
+
+## Default and Static method in Interface:
+https://www.baeldung.com/java-static-default-methods
