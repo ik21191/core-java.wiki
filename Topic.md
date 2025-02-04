@@ -68,6 +68,10 @@ _**Externalisation**_: https://www.codejava.net/java-se/file-io/understanding-ja
 https://howtodoinjava.com/gang-of-four-java-design-patterns/
 
 ### 1. Creational Design Pattern:
+Creational Design Patterns focus on the process of object creation or problems related to object creation. The _new _operator is often considered harmful as it scatters objects all over the application. Over time it can become challenging to change an implementation because classes become tightly coupled.
+
+Creational Design Patterns address this issue by decoupling the client entirely from the actual initialization process.
+
 https://www.baeldung.com/creational-design-patterns <br/>
 **Factory design pattern :** <br/>
 https://www.journaldev.com/1827/java-design-patterns-example-tutorial<br/>
