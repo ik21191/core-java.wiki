@@ -73,7 +73,7 @@ Creational Design Patterns focus on the process of object creation or problems r
 Creational Design Patterns address this issue by decoupling the client entirely from the actual initialization process.
 
 https://www.baeldung.com/creational-design-patterns <br/>
-**Factory design pattern :** We use factory design patter to create objects without specifying concrete classes and the responsibility of object creation given to some specialized factory class or sub class.
+**Factory design pattern :** We use factory design patter to create objects without specifying concrete classes and the responsibility of object creation given to some specialized factory class or sub class.<br/>
 https://www.journaldev.com/1827/java-design-patterns-example-tutorial<br/>
 https://www.journaldev.com/1392/factory-design-pattern-in-java/amp<br/>
 
