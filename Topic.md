@@ -73,11 +73,13 @@ Creational Design Patterns focus on the process of object creation or problems r
 Creational Design Patterns address this issue by decoupling the client entirely from the actual initialization process.
 
 https://www.baeldung.com/creational-design-patterns <br/>
-**Factory design pattern :** We use factory design patter to create objects without specifying concrete classes and the responsibility of object creation given to some specialized factory class or sub class.<br/>
-https://www.journaldev.com/1827/java-design-patterns-example-tutorial<br/>
-https://www.journaldev.com/1392/factory-design-pattern-in-java/amp<br/>
+**Factory design pattern :** The **Factory Pattern** is used to create an object without exposing the creation logic to the client and it creates the new object from a common interface. The factory design pattern is useful when we have an interface (**Java interface or abstract class**) and multiple sub-classes. We can create an object of subclasses based on input.  The factory design pattern says just define an interface or an abstract class and the subclasses will decide which object should be created. It means subclasses will be responsible to create the object of the class according to the use of the object.
 
-**Abstract Factory or Factory of factories :**
+https://javagoal.com/factory-design-pattern/
+
+**Abstract Factory or Factory of factories :** An **Abstract Factory Pattern** is also called the Factory of Factories because it is a super factory that creates other factories. It provides an interface that is responsible for creating a factory of related objects without explicitly specifying their classes. 
+
+The **Abstract Factory Pattern** provides a structure so that we can remove the huge number of if-else blocks and have a factory class for each sub-class.
 
 **Singleton Design Pattern**<br/>
 https://javatechonline.com/singleton-design-pattern-in-java-with-all-scenarios/<br/>
